@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Car2PCB") (type "KiCad") (uri "${KIPRJMOD}/Car2PCB.pretty") (options "") (descr "car2 carrier board"))
+)

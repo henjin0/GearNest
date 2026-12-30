@@ -62,6 +62,7 @@ GearNest/
     ├─ EPR4-C1.sc     … CADデータ（SolidCraft）
     ├─ print/         … プレート単位の3MF
     ├─ stl/           … 部品単位のSTL
+    ├─ ref/           … 購入品の簡易モデル（STEP / STL）
     └─ docs/          … 組立手順書など
 ```
 

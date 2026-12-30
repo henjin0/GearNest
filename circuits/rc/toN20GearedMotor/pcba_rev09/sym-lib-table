@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Car2") (type "KiCad") (uri "${KIPRJMOD}/Car2.kicad_sym") (options "") (descr "car2 wiring symbols"))
+)

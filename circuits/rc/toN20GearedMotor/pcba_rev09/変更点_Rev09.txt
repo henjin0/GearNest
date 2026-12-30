@@ -1,0 +1,7 @@
+2026-12-21 Rev.09（pcba_rev08_lsm からの複製）
+・電源スイッチを基板実装に変更。SW1 = MSK12C02（C431540、12 V 50 mA）が Q1 = AO3401A（C15127、Pch、4 A）のゲートをGNDへ落としてON。
+  R11 = 10k（C25804）でゲートをBAT_RAWへプルアップ（スイッチOFFで電源OFF）。外付けスイッチ用の穴は廃止。
+・レバーは基板下辺から約1.2 mm出る。右 = ON、左 = OFF。
+・シルク: MOTOR / SERVO / PWM IN・OUT2 / BATT 1S（＋−）/ XIAO外形とUSB側 / XIAO BAT（＋−）を表・裏に追加。
+・C1・C3・J1・J4 もPCBA。基板外形は変更なし。DRC 0、未配線 0、ERCエラー 0。
+・回路図のIMUアドレス表記を 0x6A に訂正。

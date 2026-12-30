@@ -1,0 +1,152 @@
+(footprint "PwmInClamp"
+(version 20260206)
+(generator "pcbnew")
+(generator_version "10.0")
+(layer "F.Cu")
+	(uuid "b5582160-c65f-4109-b8c7-c76f179adc04")
+	(descr "SOT-23, BAT54S series pair: 1 = A1, 2 = K2, 3 = K1/A2")
+	(property "Reference" "REF**"
+		(at 0 -2.4)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c528d6a5-e7ea-4cc7-91c0-74c8f41bc7c8")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BAT54S"
+		(at 0 2.4)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e375732-7d9e-490d-8a0b-f6540cc0c1ed")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ce43c6a-2e57-4e0e-890f-6a53eaeeebb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "005f7aab-4373-4e1a-a958-edbed5a7439c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C8592"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40766ff2-4820-4a97-a471-6070bad3106c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.85 -1.7)
+		(end 1.85 1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c2370767-705b-48e9-aec5-77a6cc293507")
+	)
+	(fp_rect
+		(start -0.65 -1.45)
+		(end 0.65 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "11072b95-0060-4ca7-aacc-298161946c37")
+	)
+	(fp_line
+		(start -0.76 -1.56)
+		(end 0.76 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6387e05-dd81-4f4c-96cc-cb5fa4e62eb7")
+	)
+	(fp_line
+		(start -0.76 1.56)
+		(end 0.76 1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "422940e2-5eef-4aed-ac07-c6ff6caf0c64")
+	)
+	(fp_line
+		(start -1.7 -1.56)
+		(end -0.76 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04215608-a277-4e4b-b3f8-3e7a2d6f0d56")
+	)
+	(pad "1" smd roundrect
+		(at -0.9375 -0.95)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9e338018-f4c1-4237-8064-4b2526975065")
+	)
+	(pad "2" smd roundrect
+		(at -0.9375 0.95)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7c4b522c-104e-4897-b7e0-6da1ab2ca5fd")
+	)
+	(pad "3" smd roundrect
+		(at 0.9375 0)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "5d7228c2-a793-4ab3-9986-61d705a03115")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
